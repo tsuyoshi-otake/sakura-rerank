@@ -1,0 +1,162 @@
+{
+  "gold_eligible": false,
+  "groups": {
+    "AI指示": {
+      "baseline": 100,
+      "changed": 0,
+      "gated": 100,
+      "harm": 0,
+      "measured": 100,
+      "requested": 100,
+      "rescue": 0,
+      "top32": 100,
+      "top6": 100,
+      "ungated": 100
+    },
+    "pilot": {
+      "baseline": 840,
+      "changed": 15,
+      "gated": 835,
+      "harm": 10,
+      "measured": 1000,
+      "requested": 1000,
+      "rescue": 5,
+      "top32": 1000,
+      "top6": 1000,
+      "ungated": 810
+    },
+    "ブログ": {
+      "baseline": 80,
+      "changed": 10,
+      "gated": 80,
+      "harm": 5,
+      "measured": 100,
+      "requested": 100,
+      "rescue": 5,
+      "top32": 100,
+      "top6": 100,
+      "ungated": 80
+    },
+    "メール": {
+      "baseline": 100,
+      "changed": 0,
+      "gated": 100,
+      "harm": 0,
+      "measured": 100,
+      "requested": 100,
+      "rescue": 0,
+      "top32": 100,
+      "top6": 100,
+      "ungated": 90
+    },
+    "事務": {
+      "baseline": 80,
+      "changed": 5,
+      "gated": 75,
+      "harm": 5,
+      "measured": 100,
+      "requested": 100,
+      "rescue": 0,
+      "top32": 100,
+      "top6": 100,
+      "ungated": 70
+    },
+    "同音難例": {
+      "baseline": 50,
+      "changed": 9,
+      "gated": 51,
+      "harm": 4,
+      "measured": 100,
+      "requested": 100,
+      "rescue": 5,
+      "top32": 95,
+      "top6": 95,
+      "ungated": 40
+    },
+    "報道": {
+      "baseline": 75,
+      "changed": 0,
+      "gated": 75,
+      "harm": 0,
+      "measured": 100,
+      "requested": 100,
+      "rescue": 0,
+      "top32": 100,
+      "top6": 100,
+      "ungated": 75
+    },
+    "技術開発": {
+      "baseline": 80,
+      "changed": 0,
+      "gated": 80,
+      "harm": 0,
+      "measured": 100,
+      "requested": 100,
+      "rescue": 0,
+      "top32": 100,
+      "top6": 100,
+      "ungated": 80
+    },
+    "日常会話": {
+      "baseline": 45,
+      "changed": 0,
+      "gated": 45,
+      "harm": 0,
+      "measured": 100,
+      "requested": 100,
+      "rescue": 0,
+      "top32": 100,
+      "top6": 100,
+      "ungated": 45
+    },
+    "検索": {
+      "baseline": 100,
+      "changed": 0,
+      "gated": 100,
+      "harm": 0,
+      "measured": 100,
+      "requested": 100,
+      "rescue": 0,
+      "top32": 100,
+      "top6": 100,
+      "ungated": 95
+    },
+    "業務チャット": {
+      "baseline": 100,
+      "changed": 0,
+      "gated": 100,
+      "harm": 0,
+      "measured": 100,
+      "requested": 100,
+      "rescue": 0,
+      "top32": 100,
+      "top6": 100,
+      "ungated": 100
+    },
+    "百科事典": {
+      "baseline": 80,
+      "changed": 0,
+      "gated": 80,
+      "harm": 0,
+      "measured": 100,
+      "requested": 100,
+      "rescue": 0,
+      "top32": 100,
+      "top6": 100,
+      "ungated": 75
+    }
+  },
+  "identity_sha256": "9193ee9d387d0431016347e881e2fb245833ea0d603b829e91494e3258d65877",
+  "kind": "synthetic_development_only",
+  "measured_requests": 181,
+  "model_sha256": "a58ebea1257cdc2507b02acb8b7e958181f05577fb629d7928eb1f02fe078686",
+  "pilot_families": 200,
+  "pilot_readings": 171,
+  "requests": 181,
+  "reviews": {
+    "A": "d70739cea617cb8e8296161be19ebd26da89c33cd854badb0e4df3b7aa51c767",
+    "B": "783bba31c570a34a9302855b0c87c549501bfb6d1e05a00792d7ff036abb35f4"
+  },
+  "rows_sha256": "efc086dc99ac926e585c9b8e67697ad1d6497640ac8860f2034f02eb4de9c35c",
+  "training_eligible": false
+}

@@ -1,0 +1,320 @@
+{
+  "exploratory": true,
+  "gold": false,
+  "panels": {
+    "familiar": {
+      "eligible": 200,
+      "in_scope": 200,
+      "scores": {
+        "20260814": {
+          "baseline": 100,
+          "both": 15,
+          "changes": 39,
+          "correct": 113,
+          "gained": 16,
+          "harm": 13,
+          "lost": 3,
+          "n": 200,
+          "rank_changes_vs_ref": 19,
+          "rescue": 26,
+          "swapped_both": 2
+        },
+        "20261103": {
+          "baseline": 100,
+          "both": 16,
+          "changes": 41,
+          "correct": 115,
+          "gained": 18,
+          "harm": 13,
+          "lost": 3,
+          "n": 200,
+          "rank_changes_vs_ref": 21,
+          "rescue": 28,
+          "swapped_both": 1
+        },
+        "20261104": {
+          "baseline": 100,
+          "both": 13,
+          "changes": 39,
+          "correct": 111,
+          "gained": 15,
+          "harm": 14,
+          "lost": 4,
+          "n": 200,
+          "rank_changes_vs_ref": 19,
+          "rescue": 25,
+          "swapped_both": 2
+        },
+        "reference": {
+          "baseline": 100,
+          "both": 0,
+          "changes": 20,
+          "correct": 100,
+          "gained": 0,
+          "harm": 10,
+          "lost": 0,
+          "n": 200,
+          "rank_changes_vs_ref": 0,
+          "rescue": 10
+        }
+      }
+    },
+    "growth": {
+      "eligible": 14,
+      "in_scope": 14,
+      "scores": {
+        "20260814": {
+          "baseline": 3174,
+          "changes": 129,
+          "correct": 3250,
+          "gained": 0,
+          "harm": 13,
+          "lost": 1,
+          "n": 4000,
+          "rank_changes_vs_ref": 1,
+          "rescue": 89
+        },
+        "20261103": {
+          "baseline": 3174,
+          "changes": 128,
+          "correct": 3251,
+          "gained": 0,
+          "harm": 12,
+          "lost": 0,
+          "n": 4000,
+          "rank_changes_vs_ref": 0,
+          "rescue": 89
+        },
+        "20261104": {
+          "baseline": 3174,
+          "changes": 129,
+          "correct": 3250,
+          "gained": 0,
+          "harm": 13,
+          "lost": 1,
+          "n": 4000,
+          "rank_changes_vs_ref": 1,
+          "rescue": 89
+        },
+        "reference": {
+          "baseline": 3174,
+          "changes": 128,
+          "correct": 3251,
+          "gained": 0,
+          "harm": 12,
+          "lost": 0,
+          "n": 4000,
+          "rank_changes_vs_ref": 0,
+          "rescue": 89
+        }
+      }
+    },
+    "kwdlc33": {
+      "eligible": 8,
+      "in_scope": 8,
+      "scores": {
+        "20260814": {
+          "baseline": 823,
+          "changes": 23,
+          "correct": 822,
+          "gained": 0,
+          "harm": 10,
+          "lost": 0,
+          "n": 985,
+          "rank_changes_vs_ref": 0,
+          "rescue": 9
+        },
+        "20261103": {
+          "baseline": 823,
+          "changes": 23,
+          "correct": 822,
+          "gained": 0,
+          "harm": 10,
+          "lost": 0,
+          "n": 985,
+          "rank_changes_vs_ref": 0,
+          "rescue": 9
+        },
+        "20261104": {
+          "baseline": 823,
+          "changes": 23,
+          "correct": 822,
+          "gained": 0,
+          "harm": 10,
+          "lost": 0,
+          "n": 985,
+          "rank_changes_vs_ref": 0,
+          "rescue": 9
+        },
+        "reference": {
+          "baseline": 823,
+          "changes": 23,
+          "correct": 822,
+          "gained": 0,
+          "harm": 10,
+          "lost": 0,
+          "n": 985,
+          "rank_changes_vs_ref": 0,
+          "rescue": 9
+        }
+      }
+    },
+    "kwdlc40": {
+      "eligible": 9,
+      "in_scope": 9,
+      "scores": {
+        "20260814": {
+          "baseline": 792,
+          "changes": 18,
+          "correct": 801,
+          "gained": 0,
+          "harm": 2,
+          "lost": 1,
+          "n": 991,
+          "rank_changes_vs_ref": 1,
+          "rescue": 11
+        },
+        "20261103": {
+          "baseline": 792,
+          "changes": 17,
+          "correct": 802,
+          "gained": 0,
+          "harm": 1,
+          "lost": 0,
+          "n": 991,
+          "rank_changes_vs_ref": 0,
+          "rescue": 11
+        },
+        "20261104": {
+          "baseline": 792,
+          "changes": 18,
+          "correct": 801,
+          "gained": 0,
+          "harm": 2,
+          "lost": 1,
+          "n": 991,
+          "rank_changes_vs_ref": 1,
+          "rescue": 11
+        },
+        "reference": {
+          "baseline": 792,
+          "changes": 17,
+          "correct": 802,
+          "gained": 0,
+          "harm": 1,
+          "lost": 0,
+          "n": 991,
+          "rank_changes_vs_ref": 0,
+          "rescue": 11
+        }
+      }
+    },
+    "prior": {
+      "eligible": 170,
+      "in_scope": 170,
+      "scores": {
+        "20260814": {
+          "baseline": 840,
+          "changes": 26,
+          "correct": 846,
+          "gained": 11,
+          "harm": 10,
+          "lost": 0,
+          "n": 1000,
+          "rank_changes_vs_ref": 11,
+          "rescue": 16
+        },
+        "20261103": {
+          "baseline": 840,
+          "changes": 33,
+          "correct": 853,
+          "gained": 18,
+          "harm": 10,
+          "lost": 0,
+          "n": 1000,
+          "rank_changes_vs_ref": 18,
+          "rescue": 23
+        },
+        "20261104": {
+          "baseline": 840,
+          "changes": 43,
+          "correct": 853,
+          "gained": 23,
+          "harm": 15,
+          "lost": 5,
+          "n": 1000,
+          "rank_changes_vs_ref": 28,
+          "rescue": 28
+        },
+        "reference": {
+          "baseline": 840,
+          "changes": 15,
+          "correct": 835,
+          "gained": 0,
+          "harm": 10,
+          "lost": 0,
+          "n": 1000,
+          "rank_changes_vs_ref": 0,
+          "rescue": 5
+        }
+      }
+    },
+    "untrained": {
+      "eligible": 0,
+      "in_scope": 0,
+      "scores": {
+        "20260814": {
+          "baseline": 90,
+          "both": 0,
+          "changes": 0,
+          "correct": 90,
+          "gained": 0,
+          "harm": 0,
+          "lost": 0,
+          "n": 180,
+          "rank_changes_vs_ref": 0,
+          "rescue": 0,
+          "swapped_both": 0
+        },
+        "20261103": {
+          "baseline": 90,
+          "both": 0,
+          "changes": 0,
+          "correct": 90,
+          "gained": 0,
+          "harm": 0,
+          "lost": 0,
+          "n": 180,
+          "rank_changes_vs_ref": 0,
+          "rescue": 0,
+          "swapped_both": 0
+        },
+        "20261104": {
+          "baseline": 90,
+          "both": 0,
+          "changes": 0,
+          "correct": 90,
+          "gained": 0,
+          "harm": 0,
+          "lost": 0,
+          "n": 180,
+          "rank_changes_vs_ref": 0,
+          "rescue": 0,
+          "swapped_both": 0
+        },
+        "reference": {
+          "baseline": 90,
+          "both": 0,
+          "changes": 0,
+          "correct": 90,
+          "gained": 0,
+          "harm": 0,
+          "lost": 0,
+          "n": 180,
+          "rank_changes_vs_ref": 0,
+          "rescue": 0
+        }
+      }
+    }
+  }
+}

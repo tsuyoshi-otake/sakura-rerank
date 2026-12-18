@@ -1,0 +1,84 @@
+{
+  "cache_hash": "f013293da2c7e2e1187ba2aa4274e8ba460d8ca885ffb3e4500eefe1dbab5e47",
+  "independent_gold": false,
+  "selection": {
+    "conflicting_input": 1,
+    "eligible": 536895,
+    "matched": 948065,
+    "not_rankable": 6032,
+    "prior_input": 208464,
+    "repeated": 34347,
+    "ruby_hold": 7095,
+    "short_or_flagged": 155231
+  },
+  "sizes": {
+    "10000": {
+      "inputs_hash": "e290e041560dd89a2a81aae069144cc4e23dbe86ca2827836580dc4f8f015623",
+      "labels": {
+        "0": 8350,
+        "1": 1022,
+        "2": 361,
+        "3": 127,
+        "4": 63,
+        "5": 77
+      },
+      "provenance_hash": "38be1f34dfe4202be2e2091b2d680840c6f3788e01580e2520f0e1cbad84386a",
+      "readings": 5171,
+      "sources": {
+        "aozora": 3315,
+        "jawiki": 6685
+      }
+    },
+    "50000": {
+      "inputs_hash": "ea2359a31b0ccc9e6d573641acae83ceed3392e147f54d81895fe192dc91e63c",
+      "labels": {
+        "0": 41320,
+        "1": 5349,
+        "2": 1880,
+        "3": 727,
+        "4": 371,
+        "5": 353
+      },
+      "provenance_hash": "5ae64f195e3a72fc16e0808c0ec8f22233b4c0652d435f0c946d74e8e2404b9f",
+      "readings": 12643,
+      "sources": {
+        "aozora": 17140,
+        "jawiki": 32860
+      }
+    },
+    "100000": {
+      "inputs_hash": "f652f936e89302b99ee7c49242d330e600d0c6889bce3ce15bae1f7eece5a112",
+      "labels": {
+        "0": 82670,
+        "1": 10721,
+        "2": 3770,
+        "3": 1486,
+        "4": 661,
+        "5": 692
+      },
+      "provenance_hash": "dcd0aa52bebc8c91a7059e5e2c40ba57d397b201e3f3dda26d185a9d45ebbf9c",
+      "readings": 16678,
+      "sources": {
+        "aozora": 34188,
+        "jawiki": 65812
+      }
+    },
+    "300000": {
+      "inputs_hash": "a8bf4087b227eaf464db5620c0ae4659e2eed5bc03d063be18141e6cedfb3971",
+      "labels": {
+        "0": 247770,
+        "1": 32387,
+        "2": 11162,
+        "3": 4602,
+        "4": 2048,
+        "5": 2031
+      },
+      "provenance_hash": "fc817a821c95d728f73a3120d93ed56574ffd907402a26ad4587b21b41edc69d",
+      "readings": 22979,
+      "sources": {
+        "aozora": 102726,
+        "jawiki": 197274
+      }
+    }
+  }
+}

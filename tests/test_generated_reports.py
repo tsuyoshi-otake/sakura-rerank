@@ -395,6 +395,18 @@ class GeneratedReportTests(unittest.TestCase):
         self.assertTrue(forbidden.isdisjoint(object_keys(quality)))
         self.assertTrue(forbidden.isdisjoint(object_keys(evidence)))
 
+    def test_v4_context_bound_local_evidence_matches_report(self) -> None:
+        files = {
+            "gate_a_queue_manifest_file_sha256": ROOT / "data/generated/tier-a-expanded-v4-a-audit-queue.manifest.json",
+            "owner_calibration_import_report_file_sha256": ROOT / "data/generated/v4-owner-calibration-import.report.json",
+            "owner_calibration_result_report_file_sha256": ROOT / "data/generated/v4-owner-calibration-result.report.json",
+        }
+        if not any(path.exists() for path in files.values()):
+            self.skipTest("requires the local v4 audit and calibration evidence")
+        evidence = load_report("issue-15-context-bound-ablation-v4.json")["evidence"]
+        for field, path in files.items():
+            self.assertEqual(evidence[field], hashlib.sha256(path.read_bytes()).hexdigest())
+
     def test_v4_context_bound_ablation_is_pinned_consistent_and_aggregate_only(self) -> None:
         report = load_report("issue-15-context-bound-ablation-v4.json")
 
@@ -407,18 +419,17 @@ class GeneratedReportTests(unittest.TestCase):
         evidence_paths = {
             "source_span_manifest_file_sha256": MANIFESTS
             / "jawiki-tier-a-source-spans-expanded-v4-verified.json",
-            "gate_a_queue_manifest_file_sha256": ROOT
-            / "data/generated/tier-a-expanded-v4-a-audit-queue.manifest.json",
             "gate_a_quality_report_file_sha256": REPORTS
             / "issue-15-tier-a-owner-authorized-audit-v4.json",
-            "owner_calibration_import_report_file_sha256": ROOT
-            / "data/generated/v4-owner-calibration-import.report.json",
-            "owner_calibration_result_report_file_sha256": ROOT
-            / "data/generated/v4-owner-calibration-result.report.json",
         }
-        self.assertEqual(set(report["evidence"]), set(evidence_paths))
+        pinned = {
+            "gate_a_queue_manifest_file_sha256": "fc5d88f4613cbb086fc775bb3a12a7d5801bc2f45179de126617c1a4cdfbe60e",
+            "owner_calibration_import_report_file_sha256": "9613cffcc0121d54f01ad439f2e05a65e84ed9f5e1f21cf7f0b9dad86402d552",
+            "owner_calibration_result_report_file_sha256": "66d3a3d6ab7f7cf6690f2820ac3422d786b1249e45299873bf0683e49bd90f9f",
+        }
         for field, path in evidence_paths.items():
-            self.assertEqual(report["evidence"][field], hashlib.sha256(path.read_bytes()).hexdigest())
+            pinned[field] = hashlib.sha256(path.read_bytes()).hexdigest()
+        self.assertEqual(report["evidence"], pinned)
 
         context = report["context_contract"]
         self.assertEqual(context["adopted_left_context_max_unicode_scalars"], 64)

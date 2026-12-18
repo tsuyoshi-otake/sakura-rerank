@@ -1,0 +1,199 @@
+{
+  "failures": [
+    [
+      "familiar",
+      "20260814"
+    ],
+    [
+      "familiar",
+      "20261103"
+    ],
+    [
+      "familiar",
+      "20261104"
+    ]
+  ],
+  "panels": {
+    "familiar": {
+      "eligible": 200,
+      "seeds": {
+        "20260814": {
+          "both": 38,
+          "changed": 42,
+          "correct": 134,
+          "gained": 38,
+          "harm": 4,
+          "lost": 4,
+          "n": 200
+        },
+        "20261103": {
+          "both": 38,
+          "changed": 40,
+          "correct": 134,
+          "gained": 36,
+          "harm": 4,
+          "lost": 4,
+          "n": 200
+        },
+        "20261104": {
+          "both": 38,
+          "changed": 42,
+          "correct": 134,
+          "gained": 38,
+          "harm": 4,
+          "lost": 4,
+          "n": 200
+        }
+      }
+    },
+    "growth": {
+      "eligible": 14,
+      "seeds": {
+        "20260814": {
+          "changed": 1,
+          "correct": 3283,
+          "gained": 1,
+          "harm": 10,
+          "lost": 0,
+          "n": 4000
+        },
+        "20261103": {
+          "changed": 1,
+          "correct": 3296,
+          "gained": 1,
+          "harm": 4,
+          "lost": 0,
+          "n": 4000
+        },
+        "20261104": {
+          "changed": 1,
+          "correct": 3269,
+          "gained": 1,
+          "harm": 3,
+          "lost": 0,
+          "n": 4000
+        }
+      }
+    },
+    "kwdlc33": {
+      "eligible": 8,
+      "seeds": {
+        "20260814": {
+          "changed": 0,
+          "correct": 839,
+          "gained": 0,
+          "harm": 1,
+          "lost": 0,
+          "n": 985
+        },
+        "20261103": {
+          "changed": 0,
+          "correct": 834,
+          "gained": 0,
+          "harm": 1,
+          "lost": 0,
+          "n": 985
+        },
+        "20261104": {
+          "changed": 0,
+          "correct": 832,
+          "gained": 0,
+          "harm": 0,
+          "lost": 0,
+          "n": 985
+        }
+      }
+    },
+    "kwdlc40": {
+      "eligible": 9,
+      "seeds": {
+        "20260814": {
+          "changed": 2,
+          "correct": 811,
+          "gained": 2,
+          "harm": 0,
+          "lost": 0,
+          "n": 991
+        },
+        "20261103": {
+          "changed": 2,
+          "correct": 809,
+          "gained": 2,
+          "harm": 1,
+          "lost": 0,
+          "n": 991
+        },
+        "20261104": {
+          "changed": 2,
+          "correct": 806,
+          "gained": 2,
+          "harm": 0,
+          "lost": 0,
+          "n": 991
+        }
+      }
+    },
+    "prior": {
+      "eligible": 170,
+      "seeds": {
+        "20260814": {
+          "changed": 22,
+          "correct": 856,
+          "gained": 22,
+          "harm": 6,
+          "lost": 0,
+          "n": 1000
+        },
+        "20261103": {
+          "changed": 22,
+          "correct": 857,
+          "gained": 22,
+          "harm": 5,
+          "lost": 0,
+          "n": 1000
+        },
+        "20261104": {
+          "changed": 22,
+          "correct": 857,
+          "gained": 22,
+          "harm": 5,
+          "lost": 0,
+          "n": 1000
+        }
+      }
+    },
+    "untrained": {
+      "eligible": 0,
+      "seeds": {
+        "20260814": {
+          "both": 0,
+          "changed": 0,
+          "correct": 90,
+          "gained": 0,
+          "harm": 0,
+          "lost": 0,
+          "n": 180
+        },
+        "20261103": {
+          "both": 0,
+          "changed": 0,
+          "correct": 90,
+          "gained": 0,
+          "harm": 0,
+          "lost": 0,
+          "n": 180
+        },
+        "20261104": {
+          "both": 0,
+          "changed": 0,
+          "correct": 90,
+          "gained": 0,
+          "harm": 0,
+          "lost": 0,
+          "n": 180
+        }
+      }
+    }
+  },
+  "research_only": true
+}

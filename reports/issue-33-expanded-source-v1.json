@@ -1,0 +1,18 @@
+{
+  "anchors": 7654,
+  "counts": {
+    "anchor_overlap": 11469,
+    "aozora": 10628674,
+    "duplicate": 45297,
+    "jawiki": 89371414,
+    "windows": 1906259
+  },
+  "documents": {
+    "aozora": 546,
+    "jawiki": 106831
+  },
+  "dump_sha256": "4822a58b180fc0057ce6f64325f11c34fe6396fb5ed2e4a04eaf7a9658acc12d",
+  "source_ids_sha256": "05637203901d68f1693662fef5c60c145f6786b1a84fb7ea8e0f8d9302bd2f08",
+  "text_sha256": "e6c2d68b4ec652b6e085aa7fe58d9f942a5fd9e7fd894202b1695bf5eb32ead3",
+  "tokens": 100000088
+}

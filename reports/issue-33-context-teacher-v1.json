@@ -1,0 +1,873 @@
+{
+  "checkpoint": "cf20755918400ae4ab79bc800cd59ded888124a3c96b54197b6e3d7581aa132a",
+  "gold": false,
+  "numpy": "2.3.5",
+  "research_only": true,
+  "results": {
+    "empty-20260814": {
+      "development": {
+        "empty": {
+          "gated": {
+            "baseline": 60,
+            "both": 0,
+            "changes": 0,
+            "correct": 60,
+            "harm": 0,
+            "n": 120,
+            "rescue": 0
+          },
+          "ungated": {
+            "baseline": 60,
+            "both": 0,
+            "changes": 48,
+            "correct": 60,
+            "harm": 24,
+            "n": 120,
+            "rescue": 24
+          }
+        },
+        "normal": {
+          "gated": {
+            "baseline": 60,
+            "both": 0,
+            "changes": 0,
+            "correct": 60,
+            "harm": 0,
+            "n": 120,
+            "rescue": 0
+          },
+          "ungated": {
+            "baseline": 60,
+            "both": 5,
+            "changes": 37,
+            "correct": 61,
+            "harm": 18,
+            "n": 120,
+            "rescue": 19
+          }
+        },
+        "swapped": {
+          "gated": {
+            "baseline": 60,
+            "both": 0,
+            "changes": 0,
+            "correct": 60,
+            "harm": 0,
+            "n": 120,
+            "rescue": 0
+          },
+          "ungated": {
+            "baseline": 60,
+            "both": 4,
+            "changes": 37,
+            "correct": 59,
+            "harm": 19,
+            "n": 120,
+            "rescue": 18
+          }
+        }
+      },
+      "prior_pilot": {
+        "exploratory": {
+          "groups": {
+            "other": {
+              "baseline": 760,
+              "correct": 760,
+              "harm": 0,
+              "n": 830,
+              "rescue": 0
+            },
+            "trained": {
+              "baseline": 80,
+              "correct": 80,
+              "harm": 0,
+              "n": 170,
+              "rescue": 0
+            }
+          },
+          "harm_by_reading": {}
+        },
+        "gated": {
+          "baseline": 840,
+          "changes": 0,
+          "correct": 840,
+          "harm": 0,
+          "n": 1000,
+          "rescue": 0
+        },
+        "ungated": {
+          "baseline": 840,
+          "changes": 127,
+          "correct": 796,
+          "harm": 83,
+          "n": 1000,
+          "rescue": 39
+        }
+      },
+      "train_diagnostic": {
+        "gated": {
+          "baseline": 200,
+          "both": 0,
+          "changes": 0,
+          "correct": 200,
+          "harm": 0,
+          "n": 400,
+          "rescue": 0
+        },
+        "ungated": {
+          "baseline": 200,
+          "both": 14,
+          "changes": 136,
+          "correct": 206,
+          "harm": 65,
+          "n": 400,
+          "rescue": 71
+        }
+      }
+    },
+    "empty-20261103": {
+      "development": {
+        "empty": {
+          "gated": {
+            "baseline": 60,
+            "both": 0,
+            "changes": 0,
+            "correct": 60,
+            "harm": 0,
+            "n": 120,
+            "rescue": 0
+          },
+          "ungated": {
+            "baseline": 60,
+            "both": 0,
+            "changes": 42,
+            "correct": 60,
+            "harm": 21,
+            "n": 120,
+            "rescue": 21
+          }
+        },
+        "normal": {
+          "gated": {
+            "baseline": 60,
+            "both": 0,
+            "changes": 0,
+            "correct": 60,
+            "harm": 0,
+            "n": 120,
+            "rescue": 0
+          },
+          "ungated": {
+            "baseline": 60,
+            "both": 1,
+            "changes": 34,
+            "correct": 58,
+            "harm": 18,
+            "n": 120,
+            "rescue": 16
+          }
+        },
+        "swapped": {
+          "gated": {
+            "baseline": 60,
+            "both": 0,
+            "changes": 0,
+            "correct": 60,
+            "harm": 0,
+            "n": 120,
+            "rescue": 0
+          },
+          "ungated": {
+            "baseline": 60,
+            "both": 3,
+            "changes": 34,
+            "correct": 62,
+            "harm": 16,
+            "n": 120,
+            "rescue": 18
+          }
+        }
+      },
+      "prior_pilot": {
+        "exploratory": {
+          "groups": {
+            "other": {
+              "baseline": 760,
+              "correct": 755,
+              "harm": 5,
+              "n": 830,
+              "rescue": 0
+            },
+            "trained": {
+              "baseline": 80,
+              "correct": 80,
+              "harm": 0,
+              "n": 170,
+              "rescue": 0
+            }
+          },
+          "harm_by_reading": {
+            "\u304d\u304b\u3093": 5
+          }
+        },
+        "gated": {
+          "baseline": 840,
+          "changes": 5,
+          "correct": 835,
+          "harm": 5,
+          "n": 1000,
+          "rescue": 0
+        },
+        "ungated": {
+          "baseline": 840,
+          "changes": 119,
+          "correct": 802,
+          "harm": 76,
+          "n": 1000,
+          "rescue": 38
+        }
+      },
+      "train_diagnostic": {
+        "gated": {
+          "baseline": 200,
+          "both": 0,
+          "changes": 0,
+          "correct": 200,
+          "harm": 0,
+          "n": 400,
+          "rescue": 0
+        },
+        "ungated": {
+          "baseline": 200,
+          "both": 5,
+          "changes": 131,
+          "correct": 199,
+          "harm": 66,
+          "n": 400,
+          "rescue": 65
+        }
+      }
+    },
+    "empty-20261104": {
+      "development": {
+        "empty": {
+          "gated": {
+            "baseline": 60,
+            "both": 0,
+            "changes": 0,
+            "correct": 60,
+            "harm": 0,
+            "n": 120,
+            "rescue": 0
+          },
+          "ungated": {
+            "baseline": 60,
+            "both": 0,
+            "changes": 48,
+            "correct": 60,
+            "harm": 24,
+            "n": 120,
+            "rescue": 24
+          }
+        },
+        "normal": {
+          "gated": {
+            "baseline": 60,
+            "both": 0,
+            "changes": 0,
+            "correct": 60,
+            "harm": 0,
+            "n": 120,
+            "rescue": 0
+          },
+          "ungated": {
+            "baseline": 60,
+            "both": 8,
+            "changes": 44,
+            "correct": 64,
+            "harm": 20,
+            "n": 120,
+            "rescue": 24
+          }
+        },
+        "swapped": {
+          "gated": {
+            "baseline": 60,
+            "both": 0,
+            "changes": 0,
+            "correct": 60,
+            "harm": 0,
+            "n": 120,
+            "rescue": 0
+          },
+          "ungated": {
+            "baseline": 60,
+            "both": 4,
+            "changes": 44,
+            "correct": 56,
+            "harm": 24,
+            "n": 120,
+            "rescue": 20
+          }
+        }
+      },
+      "prior_pilot": {
+        "exploratory": {
+          "groups": {
+            "other": {
+              "baseline": 760,
+              "correct": 755,
+              "harm": 5,
+              "n": 830,
+              "rescue": 0
+            },
+            "trained": {
+              "baseline": 80,
+              "correct": 80,
+              "harm": 0,
+              "n": 170,
+              "rescue": 0
+            }
+          },
+          "harm_by_reading": {
+            "\u304d\u304b\u3093": 5
+          }
+        },
+        "gated": {
+          "baseline": 840,
+          "changes": 5,
+          "correct": 835,
+          "harm": 5,
+          "n": 1000,
+          "rescue": 0
+        },
+        "ungated": {
+          "baseline": 840,
+          "changes": 115,
+          "correct": 799,
+          "harm": 78,
+          "n": 1000,
+          "rescue": 37
+        }
+      },
+      "train_diagnostic": {
+        "gated": {
+          "baseline": 200,
+          "both": 0,
+          "changes": 0,
+          "correct": 200,
+          "harm": 0,
+          "n": 400,
+          "rescue": 0
+        },
+        "ungated": {
+          "baseline": 200,
+          "both": 13,
+          "changes": 152,
+          "correct": 206,
+          "harm": 73,
+          "n": 400,
+          "rescue": 79
+        }
+      }
+    },
+    "normal-20260814": {
+      "development": {
+        "empty": {
+          "gated": {
+            "baseline": 60,
+            "both": 0,
+            "changes": 24,
+            "correct": 60,
+            "harm": 12,
+            "n": 120,
+            "rescue": 12
+          },
+          "ungated": {
+            "baseline": 60,
+            "both": 0,
+            "changes": 72,
+            "correct": 60,
+            "harm": 36,
+            "n": 120,
+            "rescue": 36
+          }
+        },
+        "normal": {
+          "gated": {
+            "baseline": 60,
+            "both": 19,
+            "changes": 26,
+            "correct": 78,
+            "harm": 4,
+            "n": 120,
+            "rescue": 22
+          },
+          "ungated": {
+            "baseline": 60,
+            "both": 30,
+            "changes": 53,
+            "correct": 85,
+            "harm": 14,
+            "n": 120,
+            "rescue": 39
+          }
+        },
+        "swapped": {
+          "gated": {
+            "baseline": 60,
+            "both": 1,
+            "changes": 26,
+            "correct": 42,
+            "harm": 22,
+            "n": 120,
+            "rescue": 4
+          },
+          "ungated": {
+            "baseline": 60,
+            "both": 5,
+            "changes": 53,
+            "correct": 35,
+            "harm": 39,
+            "n": 120,
+            "rescue": 14
+          }
+        }
+      },
+      "prior_pilot": {
+        "exploratory": {
+          "groups": {
+            "other": {
+              "baseline": 760,
+              "correct": 751,
+              "harm": 9,
+              "n": 830,
+              "rescue": 0
+            },
+            "trained": {
+              "baseline": 80,
+              "correct": 107,
+              "harm": 2,
+              "n": 170,
+              "rescue": 29
+            }
+          },
+          "harm_by_reading": {
+            "\u304d\u304b\u3093": 4,
+            "\u304d\u3058": 2,
+            "\u3057\u306f\u3089\u3044": 5
+          }
+        },
+        "gated": {
+          "baseline": 840,
+          "changes": 40,
+          "correct": 858,
+          "harm": 11,
+          "n": 1000,
+          "rescue": 29
+        },
+        "ungated": {
+          "baseline": 840,
+          "changes": 128,
+          "correct": 868,
+          "harm": 50,
+          "n": 1000,
+          "rescue": 78
+        }
+      },
+      "train_diagnostic": {
+        "gated": {
+          "baseline": 200,
+          "both": 115,
+          "changes": 115,
+          "correct": 315,
+          "harm": 0,
+          "n": 400,
+          "rescue": 115
+        },
+        "ungated": {
+          "baseline": 200,
+          "both": 169,
+          "changes": 207,
+          "correct": 367,
+          "harm": 20,
+          "n": 400,
+          "rescue": 187
+        }
+      }
+    },
+    "normal-20261103": {
+      "development": {
+        "empty": {
+          "gated": {
+            "baseline": 60,
+            "both": 0,
+            "changes": 6,
+            "correct": 60,
+            "harm": 3,
+            "n": 120,
+            "rescue": 3
+          },
+          "ungated": {
+            "baseline": 60,
+            "both": 0,
+            "changes": 66,
+            "correct": 60,
+            "harm": 33,
+            "n": 120,
+            "rescue": 33
+          }
+        },
+        "normal": {
+          "gated": {
+            "baseline": 60,
+            "both": 16,
+            "changes": 21,
+            "correct": 73,
+            "harm": 4,
+            "n": 120,
+            "rescue": 17
+          },
+          "ungated": {
+            "baseline": 60,
+            "both": 29,
+            "changes": 54,
+            "correct": 82,
+            "harm": 16,
+            "n": 120,
+            "rescue": 38
+          }
+        },
+        "swapped": {
+          "gated": {
+            "baseline": 60,
+            "both": 3,
+            "changes": 21,
+            "correct": 47,
+            "harm": 17,
+            "n": 120,
+            "rescue": 4
+          },
+          "ungated": {
+            "baseline": 60,
+            "both": 7,
+            "changes": 54,
+            "correct": 38,
+            "harm": 38,
+            "n": 120,
+            "rescue": 16
+          }
+        }
+      },
+      "prior_pilot": {
+        "exploratory": {
+          "groups": {
+            "other": {
+              "baseline": 760,
+              "correct": 756,
+              "harm": 4,
+              "n": 830,
+              "rescue": 0
+            },
+            "trained": {
+              "baseline": 80,
+              "correct": 108,
+              "harm": 0,
+              "n": 170,
+              "rescue": 28
+            }
+          },
+          "harm_by_reading": {
+            "\u304d\u304b\u3093": 4
+          }
+        },
+        "gated": {
+          "baseline": 840,
+          "changes": 32,
+          "correct": 864,
+          "harm": 4,
+          "n": 1000,
+          "rescue": 28
+        },
+        "ungated": {
+          "baseline": 840,
+          "changes": 117,
+          "correct": 857,
+          "harm": 50,
+          "n": 1000,
+          "rescue": 67
+        }
+      },
+      "train_diagnostic": {
+        "gated": {
+          "baseline": 200,
+          "both": 111,
+          "changes": 111,
+          "correct": 311,
+          "harm": 0,
+          "n": 400,
+          "rescue": 111
+        },
+        "ungated": {
+          "baseline": 200,
+          "both": 166,
+          "changes": 194,
+          "correct": 362,
+          "harm": 16,
+          "n": 400,
+          "rescue": 178
+        }
+      }
+    },
+    "normal-20261104": {
+      "development": {
+        "empty": {
+          "gated": {
+            "baseline": 60,
+            "both": 0,
+            "changes": 18,
+            "correct": 60,
+            "harm": 9,
+            "n": 120,
+            "rescue": 9
+          },
+          "ungated": {
+            "baseline": 60,
+            "both": 0,
+            "changes": 66,
+            "correct": 60,
+            "harm": 33,
+            "n": 120,
+            "rescue": 33
+          }
+        },
+        "normal": {
+          "gated": {
+            "baseline": 60,
+            "both": 18,
+            "changes": 28,
+            "correct": 76,
+            "harm": 6,
+            "n": 120,
+            "rescue": 22
+          },
+          "ungated": {
+            "baseline": 60,
+            "both": 29,
+            "changes": 59,
+            "correct": 85,
+            "harm": 17,
+            "n": 120,
+            "rescue": 42
+          }
+        },
+        "swapped": {
+          "gated": {
+            "baseline": 60,
+            "both": 2,
+            "changes": 28,
+            "correct": 44,
+            "harm": 22,
+            "n": 120,
+            "rescue": 6
+          },
+          "ungated": {
+            "baseline": 60,
+            "both": 4,
+            "changes": 59,
+            "correct": 35,
+            "harm": 42,
+            "n": 120,
+            "rescue": 17
+          }
+        }
+      },
+      "prior_pilot": {
+        "exploratory": {
+          "groups": {
+            "other": {
+              "baseline": 760,
+              "correct": 755,
+              "harm": 5,
+              "n": 830,
+              "rescue": 0
+            },
+            "trained": {
+              "baseline": 80,
+              "correct": 110,
+              "harm": 5,
+              "n": 170,
+              "rescue": 35
+            }
+          },
+          "harm_by_reading": {
+            "\u304d\u304b\u3093": 5,
+            "\u304d\u3058": 5
+          }
+        },
+        "gated": {
+          "baseline": 840,
+          "changes": 45,
+          "correct": 865,
+          "harm": 10,
+          "n": 1000,
+          "rescue": 35
+        },
+        "ungated": {
+          "baseline": 840,
+          "changes": 136,
+          "correct": 854,
+          "harm": 60,
+          "n": 1000,
+          "rescue": 74
+        }
+      },
+      "train_diagnostic": {
+        "gated": {
+          "baseline": 200,
+          "both": 133,
+          "changes": 133,
+          "correct": 333,
+          "harm": 0,
+          "n": 400,
+          "rescue": 133
+        },
+        "ungated": {
+          "baseline": 200,
+          "both": 178,
+          "changes": 204,
+          "correct": 376,
+          "harm": 14,
+          "n": 400,
+          "rescue": 190
+        }
+      }
+    },
+    "reference": {
+      "development": {
+        "empty": {
+          "gated": {
+            "baseline": 60,
+            "both": 0,
+            "changes": 12,
+            "correct": 60,
+            "harm": 6,
+            "n": 120,
+            "rescue": 6
+          },
+          "ungated": {
+            "baseline": 60,
+            "both": 0,
+            "changes": 30,
+            "correct": 57,
+            "harm": 15,
+            "n": 120,
+            "rescue": 12
+          }
+        },
+        "normal": {
+          "gated": {
+            "baseline": 60,
+            "both": 0,
+            "changes": 12,
+            "correct": 60,
+            "harm": 6,
+            "n": 120,
+            "rescue": 6
+          },
+          "ungated": {
+            "baseline": 60,
+            "both": 0,
+            "changes": 30,
+            "correct": 57,
+            "harm": 15,
+            "n": 120,
+            "rescue": 12
+          }
+        },
+        "swapped": {
+          "gated": {
+            "baseline": 60,
+            "both": 0,
+            "changes": 12,
+            "correct": 60,
+            "harm": 6,
+            "n": 120,
+            "rescue": 6
+          },
+          "ungated": {
+            "baseline": 60,
+            "both": 0,
+            "changes": 30,
+            "correct": 57,
+            "harm": 15,
+            "n": 120,
+            "rescue": 12
+          }
+        }
+      },
+      "prior_pilot": {
+        "exploratory": {
+          "groups": {
+            "other": {
+              "baseline": 760,
+              "correct": 755,
+              "harm": 5,
+              "n": 830,
+              "rescue": 0
+            },
+            "trained": {
+              "baseline": 80,
+              "correct": 80,
+              "harm": 5,
+              "n": 170,
+              "rescue": 5
+            }
+          },
+          "harm_by_reading": {
+            "\u304b\u3093\u305d\u3046": 5,
+            "\u3057\u306f\u3089\u3044": 5
+          }
+        },
+        "gated": {
+          "baseline": 840,
+          "changes": 15,
+          "correct": 835,
+          "harm": 10,
+          "n": 1000,
+          "rescue": 5
+        },
+        "ungated": {
+          "baseline": 840,
+          "changes": 70,
+          "correct": 810,
+          "harm": 50,
+          "n": 1000,
+          "rescue": 20
+        }
+      },
+      "train_diagnostic": {
+        "gated": {
+          "baseline": 200,
+          "both": 1,
+          "changes": 39,
+          "correct": 201,
+          "harm": 19,
+          "n": 400,
+          "rescue": 20
+        },
+        "ungated": {
+          "baseline": 200,
+          "both": 0,
+          "changes": 100,
+          "correct": 190,
+          "harm": 50,
+          "n": 400,
+          "rescue": 40
+        }
+      }
+    }
+  },
+  "steps": 120,
+  "torch": "2.12.1+cu130"
+}

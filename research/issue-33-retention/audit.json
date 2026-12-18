@@ -1,0 +1,30 @@
+{
+  "groups": {
+    "familiar": {
+      "hits": 0,
+      "rows": 200,
+      "sha256": "14b45a468c3e28e29d9bf6d29a23ec93fba19eff975eb5b92331efe61576319b"
+    },
+    "old_dev": {
+      "hits": 0,
+      "rows": 120,
+      "sha256": "527fe915c3028348268689973ffa12ee9aba125a4adb5c7254b89e0bfbc23ee8"
+    },
+    "prior": {
+      "hits": 0,
+      "rows": 1100,
+      "sha256": "406433c6f76a5d0ded65dd3cc34bac1a5f47b8076247d8820a9f70310dddcfe8"
+    },
+    "train": {
+      "hits": 0,
+      "rows": 400,
+      "sha256": "f855bddea5942fcabf872f966bf7334bd67b43c7eb2114ca0fac5f5ffde92194"
+    },
+    "untrained": {
+      "hits": 0,
+      "rows": 180,
+      "sha256": "0678e7ab512c32ed557bee8db381edfbc19bd722a4b8683dec4664646998d831"
+    }
+  },
+  "historical_keys": 396794
+}

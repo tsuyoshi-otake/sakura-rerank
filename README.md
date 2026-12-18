@@ -8,12 +8,24 @@ The project reranks bounded N-best full-path candidates produced by Sakura
 Input. It does **not** replace the dictionary, lattice, Viterbi search, or
 candidate generator.
 
-**Adopted accuracy remains 90.72%; an improvement has not been demonstrated.**
+**[Research preview 5](research/issue-33-expanded/preview.md)** provides a
+standalone CPU selector for locally held continuation exports. It verifies the
+model digest, enforces the matching cutoff and keeps the original order on a
+failed request. The source archive includes a runnable synthetic ONNX test.
+It contains no trained model, training examples or installer.
+
+**Adopted accuracy remains 90.72%.** The [100M-character and 10k paired-input
+experiments](research/issue-33-expanded/README.md) extend the
+[300,000-input study](research/issue-33-boundary-lm/README.md). The new
+protected ranker matched 81–120 more source rows than #29 on 5,976 previously
+observed examples. Its single-thread ONNX p95 was 0.79–0.82 ms on preencoded
+requests. Group-level regressions block replacement. Independent IME quality
+remains unverified. See the [E0–E9 status](research/issue-33-boundary-lm/roadmap.md).
 The [Gold evidence audit](research/issue-31-gold-evidence/README.md) distinguishes
 KNBC/KWDLC/Tatoeba/AJIMEE annotation guarantees from independent IME-label quality.
 The certified Gold trust set and independently usable Test capacity are both zero.
-Release is blocked on externally justified, task-matched quality evidence;
-no automatic fit or source-search loop follows. All 1,100 tests pass.
+Production deployment still requires externally justified, task-matched quality
+evidence. No automatic fit or source-search loop follows.
 The [prospective partition](research/issue-35-consumption-partition/README.md)
 leaves615 inputs/47 source groups only as a metadata counterfactual, not new Gold.
 Safety0.25%, complete provenance and parent#1's full release requirements remain.

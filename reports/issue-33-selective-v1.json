@@ -1,0 +1,246 @@
+{
+  "research_only": true,
+  "seeds": {
+    "20260814": {
+      "failures": [
+        "growth"
+      ],
+      "gain": 5,
+      "panels": {
+        "familiar": {
+          "additional": 0,
+          "both": 0,
+          "confirmed": 4,
+          "correct": 100,
+          "gained": 0,
+          "harm": 0,
+          "lost": 0,
+          "n": 200,
+          "rescue": 0
+        },
+        "growth": {
+          "additional": 8,
+          "benchmark": {
+            "p50_ms": 0.52135,
+            "p95_ms": 0.9113099999999998,
+            "p99_ms": 1.3138150000000004,
+            "requests": 10000
+          },
+          "confirmed": 142,
+          "correct": 3284,
+          "gained": 3,
+          "harm": 11,
+          "lost": 1,
+          "n": 4000,
+          "rescue": 121
+        },
+        "kwdlc33": {
+          "additional": 2,
+          "confirmed": 25,
+          "correct": 841,
+          "gained": 2,
+          "harm": 1,
+          "lost": 0,
+          "n": 985,
+          "rescue": 19
+        },
+        "kwdlc40": {
+          "additional": 1,
+          "confirmed": 25,
+          "correct": 810,
+          "gained": 1,
+          "harm": 0,
+          "lost": 0,
+          "n": 991,
+          "rescue": 18
+        },
+        "prior": {
+          "additional": 0,
+          "confirmed": 7,
+          "correct": 834,
+          "gained": 0,
+          "harm": 6,
+          "lost": 0,
+          "n": 1000,
+          "rescue": 0
+        },
+        "untrained": {
+          "additional": 0,
+          "both": 0,
+          "confirmed": 1,
+          "correct": 90,
+          "gained": 0,
+          "harm": 0,
+          "lost": 0,
+          "n": 180,
+          "rescue": 0
+        }
+      },
+      "rule": {
+        "bound": 3.850515842437744,
+        "exposed": 26
+      }
+    },
+    "20261103": {
+      "failures": [
+        "growth"
+      ],
+      "gain": 2,
+      "panels": {
+        "familiar": {
+          "additional": 0,
+          "both": 2,
+          "confirmed": 2,
+          "correct": 102,
+          "gained": 0,
+          "harm": 0,
+          "lost": 0,
+          "n": 200,
+          "rescue": 2
+        },
+        "growth": {
+          "additional": 2,
+          "benchmark": {
+            "p50_ms": 0.5276,
+            "p95_ms": 0.9331099999999999,
+            "p99_ms": 1.3384,
+            "requests": 10000
+          },
+          "confirmed": 135,
+          "correct": 3295,
+          "gained": 1,
+          "harm": 5,
+          "lost": 1,
+          "n": 4000,
+          "rescue": 126
+        },
+        "kwdlc33": {
+          "additional": 1,
+          "confirmed": 34,
+          "correct": 835,
+          "gained": 1,
+          "harm": 1,
+          "lost": 0,
+          "n": 985,
+          "rescue": 13
+        },
+        "kwdlc40": {
+          "additional": 1,
+          "confirmed": 22,
+          "correct": 808,
+          "gained": 1,
+          "harm": 1,
+          "lost": 0,
+          "n": 991,
+          "rescue": 17
+        },
+        "prior": {
+          "additional": 0,
+          "confirmed": 2,
+          "correct": 835,
+          "gained": 0,
+          "harm": 5,
+          "lost": 0,
+          "n": 1000,
+          "rescue": 0
+        },
+        "untrained": {
+          "additional": 0,
+          "both": 0,
+          "confirmed": 1,
+          "correct": 90,
+          "gained": 0,
+          "harm": 0,
+          "lost": 0,
+          "n": 180,
+          "rescue": 0
+        }
+      },
+      "rule": {
+        "bound": 4.267886161804199,
+        "exposed": 23
+      }
+    },
+    "20261104": {
+      "failures": [
+        "growth",
+        "p95"
+      ],
+      "gain": 21,
+      "panels": {
+        "familiar": {
+          "additional": 0,
+          "both": 0,
+          "confirmed": 4,
+          "correct": 100,
+          "gained": 0,
+          "harm": 0,
+          "lost": 0,
+          "n": 200,
+          "rescue": 0
+        },
+        "growth": {
+          "additional": 19,
+          "benchmark": {
+            "p50_ms": 0.574,
+            "p95_ms": 1.0880899999999987,
+            "p99_ms": 1.5550320000000006,
+            "requests": 10000
+          },
+          "confirmed": 183,
+          "correct": 3282,
+          "gained": 15,
+          "harm": 4,
+          "lost": 1,
+          "n": 4000,
+          "rescue": 112
+        },
+        "kwdlc33": {
+          "additional": 6,
+          "confirmed": 39,
+          "correct": 838,
+          "gained": 6,
+          "harm": 0,
+          "lost": 0,
+          "n": 985,
+          "rescue": 15
+        },
+        "kwdlc40": {
+          "additional": 2,
+          "confirmed": 38,
+          "correct": 805,
+          "gained": 1,
+          "harm": 0,
+          "lost": 0,
+          "n": 991,
+          "rescue": 13
+        },
+        "prior": {
+          "additional": 0,
+          "confirmed": 11,
+          "correct": 835,
+          "gained": 0,
+          "harm": 5,
+          "lost": 0,
+          "n": 1000,
+          "rescue": 0
+        },
+        "untrained": {
+          "additional": 0,
+          "both": 0,
+          "confirmed": 0,
+          "correct": 90,
+          "gained": 0,
+          "harm": 0,
+          "lost": 0,
+          "n": 180,
+          "rescue": 0
+        }
+      },
+      "rule": {
+        "bound": 3.8721823692321777,
+        "exposed": 24
+      }
+    }
+  }
+}

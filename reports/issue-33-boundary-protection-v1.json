@@ -1,0 +1,323 @@
+{
+  "cpu": {
+    "20260814": {
+      "p50_ms": 2.9881,
+      "p95_ms": 4.072154999999999,
+      "p99_ms": 5.0203320000000025,
+      "rank_mismatches": 0,
+      "requests": 10000
+    },
+    "20261103": {
+      "p50_ms": 2.5971,
+      "p95_ms": 3.6804849999999987,
+      "p99_ms": 4.54661,
+      "rank_mismatches": 0,
+      "requests": 10000
+    },
+    "20261104": {
+      "p50_ms": 2.43365,
+      "p95_ms": 3.47521,
+      "p99_ms": 4.252536000000001,
+      "rank_mismatches": 0,
+      "requests": 10000
+    }
+  },
+  "decision": {
+    "20260814": {
+      "failures": [],
+      "gain": 55
+    },
+    "20261103": {
+      "failures": [],
+      "gain": 61
+    },
+    "20261104": {
+      "failures": [],
+      "gain": 29
+    }
+  },
+  "independent_calibration": false,
+  "panels": {
+    "familiar": {
+      "reference": {
+        "baseline": 100,
+        "both": 0,
+        "changes": 20,
+        "correct": 100,
+        "gained": 0,
+        "harm": 10,
+        "lost": 0,
+        "n": 200,
+        "rank_changes_vs_ref": 0,
+        "rescue": 10
+      },
+      "seeds": {
+        "20260814": {
+          "300000": {
+            "baseline": 100,
+            "both": 0,
+            "correct": 100,
+            "harm": 0,
+            "n": 200,
+            "rescue": 0
+          }
+        },
+        "20261103": {
+          "300000": {
+            "baseline": 100,
+            "both": 2,
+            "correct": 102,
+            "harm": 0,
+            "n": 200,
+            "rescue": 2
+          }
+        },
+        "20261104": {
+          "300000": {
+            "baseline": 100,
+            "both": 0,
+            "correct": 100,
+            "harm": 0,
+            "n": 200,
+            "rescue": 0
+          }
+        }
+      }
+    },
+    "growth": {
+      "reference": {
+        "baseline": 3174,
+        "changes": 128,
+        "correct": 3251,
+        "gained": 0,
+        "harm": 12,
+        "lost": 0,
+        "n": 4000,
+        "rank_changes_vs_ref": 0,
+        "rescue": 89
+      },
+      "seeds": {
+        "20260814": {
+          "300000": {
+            "baseline": 3174,
+            "correct": 3282,
+            "harm": 10,
+            "n": 4000,
+            "rescue": 118
+          }
+        },
+        "20261103": {
+          "300000": {
+            "baseline": 3174,
+            "correct": 3295,
+            "harm": 4,
+            "n": 4000,
+            "rescue": 125
+          }
+        },
+        "20261104": {
+          "300000": {
+            "baseline": 3174,
+            "correct": 3268,
+            "harm": 3,
+            "n": 4000,
+            "rescue": 97
+          }
+        }
+      }
+    },
+    "kwdlc33": {
+      "reference": {
+        "baseline": 823,
+        "changes": 23,
+        "correct": 822,
+        "gained": 0,
+        "harm": 10,
+        "lost": 0,
+        "n": 985,
+        "rank_changes_vs_ref": 0,
+        "rescue": 9
+      },
+      "seeds": {
+        "20260814": {
+          "300000": {
+            "baseline": 823,
+            "correct": 839,
+            "harm": 1,
+            "n": 985,
+            "rescue": 17
+          }
+        },
+        "20261103": {
+          "300000": {
+            "baseline": 823,
+            "correct": 834,
+            "harm": 1,
+            "n": 985,
+            "rescue": 12
+          }
+        },
+        "20261104": {
+          "300000": {
+            "baseline": 823,
+            "correct": 832,
+            "harm": 0,
+            "n": 985,
+            "rescue": 9
+          }
+        }
+      }
+    },
+    "kwdlc40": {
+      "reference": {
+        "baseline": 792,
+        "changes": 17,
+        "correct": 802,
+        "gained": 0,
+        "harm": 1,
+        "lost": 0,
+        "n": 991,
+        "rank_changes_vs_ref": 0,
+        "rescue": 11
+      },
+      "seeds": {
+        "20260814": {
+          "300000": {
+            "baseline": 792,
+            "correct": 809,
+            "harm": 0,
+            "n": 991,
+            "rescue": 17
+          }
+        },
+        "20261103": {
+          "300000": {
+            "baseline": 792,
+            "correct": 807,
+            "harm": 1,
+            "n": 991,
+            "rescue": 16
+          }
+        },
+        "20261104": {
+          "300000": {
+            "baseline": 792,
+            "correct": 804,
+            "harm": 0,
+            "n": 991,
+            "rescue": 12
+          }
+        }
+      }
+    },
+    "prior": {
+      "reference": {
+        "baseline": 840,
+        "changes": 15,
+        "correct": 835,
+        "gained": 0,
+        "harm": 10,
+        "lost": 0,
+        "n": 1000,
+        "rank_changes_vs_ref": 0,
+        "rescue": 5
+      },
+      "seeds": {
+        "20260814": {
+          "300000": {
+            "baseline": 840,
+            "correct": 834,
+            "harm": 6,
+            "n": 1000,
+            "rescue": 0
+          }
+        },
+        "20261103": {
+          "300000": {
+            "baseline": 840,
+            "correct": 835,
+            "harm": 5,
+            "n": 1000,
+            "rescue": 0
+          }
+        },
+        "20261104": {
+          "300000": {
+            "baseline": 840,
+            "correct": 835,
+            "harm": 5,
+            "n": 1000,
+            "rescue": 0
+          }
+        }
+      }
+    },
+    "untrained": {
+      "reference": {
+        "baseline": 90,
+        "both": 0,
+        "changes": 0,
+        "correct": 90,
+        "gained": 0,
+        "harm": 0,
+        "lost": 0,
+        "n": 180,
+        "rank_changes_vs_ref": 0,
+        "rescue": 0
+      },
+      "seeds": {
+        "20260814": {
+          "300000": {
+            "baseline": 90,
+            "both": 0,
+            "correct": 90,
+            "harm": 0,
+            "n": 180,
+            "rescue": 0
+          }
+        },
+        "20261103": {
+          "300000": {
+            "baseline": 90,
+            "both": 0,
+            "correct": 90,
+            "harm": 0,
+            "n": 180,
+            "rescue": 0
+          }
+        },
+        "20261104": {
+          "300000": {
+            "baseline": 90,
+            "both": 0,
+            "correct": 90,
+            "harm": 0,
+            "n": 180,
+            "rescue": 0
+          }
+        }
+      }
+    }
+  },
+  "research_only": true,
+  "rules": {
+    "20260814": {
+      "cutoff": 3.0577945709228516,
+      "limit": 11,
+      "observed": 11,
+      "reference_correct": 11120
+    },
+    "20261103": {
+      "cutoff": 3.000044345855713,
+      "limit": 11,
+      "observed": 11,
+      "reference_correct": 11120
+    },
+    "20261104": {
+      "cutoff": 3.57692289352417,
+      "limit": 11,
+      "observed": 11,
+      "reference_correct": 11120
+    }
+  }
+}
